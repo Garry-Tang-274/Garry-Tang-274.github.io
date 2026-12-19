@@ -75,11 +75,14 @@ permalink: /cv/
   <section class="cv-section">
     <h2>Selected public projects</h2>
     <div class="cv-project-list">
+      <p><a href="/projects/"><strong>Selected work</strong></a> — demos, downloads and notes, in English and Chinese.</p>
+      <p><a href="https://github.com/Garry-Tang-274/paper-reading-kit"><strong>Paper Reading Kit</strong></a> — a browser reader with an interactive note on precision and recall.</p>
+      <p><a href="https://github.com/Garry-Tang-274/FieldSQL-Android"><strong>FieldSQL</strong></a> — an Android SQL workbench with local SQLite examples and optional on-device inference.</p>
       <p><a href="https://github.com/Garry-Tang-274/AI-Lightroom"><strong>AI Lightroom</strong></a> — a Windows photo editor with manual adjustments, optional AI editing suggestions, and support for local and cloud models.</p>
       <p><a href="https://github.com/Garry-Tang-274/bioinformatics-paper-reading-workflow"><strong>Bioinformatics Paper Reading Workflow</strong></a> — reading templates and methodological checklists.</p>
       <p><a href="https://github.com/Garry-Tang-274/windows-remote-research-playbook"><strong>Windows Remote Research Playbook</strong></a> — notes on remote research environments and troubleshooting.</p>
-      <p><a href="https://github.com/Garry-Tang-274/student-calendar-coordinator"><strong>Student Calendar Coordinator</strong></a> — a scheduling tool that lets users review a proposed schedule before applying it.</p>
-      <p><a href="https://github.com/Garry-Tang-274/battlefield-web-fps-prototype"><strong>Archipelago Frontline Web FPS</strong></a> — a browser prototype built with JavaScript and Three.js.</p>
+      <p><a href="https://github.com/Garry-Tang-274/student-calendar-coordinator"><strong>Student Calendar Coordinator</strong></a> — a no-code guide to reconciling timetable changes and deadlines.</p>
+      <p><a href="https://github.com/Garry-Tang-274/battlefield-web-fps-prototype"><strong>Archipelago Frontline Web FPS</strong></a> — a single-player browser game with AI teams, built with JavaScript and Three.js.</p>
     </div>
   </section>
 

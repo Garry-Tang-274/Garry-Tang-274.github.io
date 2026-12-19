@@ -11,19 +11,28 @@ description: A Windows photo editor with manual controls and optional AI editing
 
 <div class="page-shell">
   <section class="page-hero">
-    <p class="page-kicker">SOFTWARE · RECENT BUILD · 最近开发</p>
+    <p class="page-kicker">WINDOWS · 1.2.0</p>
     <h1>AI Lightroom</h1>
-    <p class="lead-cn">A Windows photo editor with exposure, colour, curve, and mask controls. Optionally, describe an edit in words and let AI suggest the settings.</p>
-    <p class="zh-secondary">一款 Windows 照片编辑器。可以手动调整曝光、色彩、曲线和蒙版，也可以用文字描述效果，让 AI 建议参数。</p>
+    <p class="lead-cn">Edit a set of photographs without losing your place. Save the colours and curves as a recipe, then fine-tune the exposure and masks on each frame.</p>
+    <p class="zh-secondary">把一组照片一起打开，先将色调和曲线存成配方，再按每张照片的光线单独调整曝光和蒙版。</p>
     <div class="page-actions">
-      <a class="button primary" href="https://github.com/Garry-Tang-274/AI-Lightroom" target="_blank" rel="noopener">GitHub repository ↗</a>
+      <a class="button primary" href="https://github.com/Garry-Tang-274/AI-Lightroom/releases/latest">Windows download · 下载 ↗</a>
+      <a class="button secondary" href="https://github.com/Garry-Tang-274/AI-Lightroom" target="_blank" rel="noopener">GitHub repository ↗</a>
       <a class="button secondary" href="{{ '/' | relative_url }}">Home</a>
       <a class="button secondary" href="{{ '/photography' | relative_url }}">Photography</a>
     </div>
   </section>
 
   <section class="cv-section">
-    <h2>How it works · 怎么用</h2>
+    <h2>One evening, three frames · 同一场日落，三张照片</h2>
+    <p>A grading recipe replaces exposure but leaves the destination photo’s geometry, masks and watermark in place. Apply the recipe first, then adjust each image. <a href="https://github.com/Garry-Tang-274/AI-Lightroom/blob/main/docs/EDITING_WORKFLOWS.md">Follow the sunset example ↗</a></p>
+    <p class="zh-secondary">配方会覆盖曝光值，保留目标照片的几何校正、蒙版和水印。先套配方，再逐张调光。<a href="https://github.com/Garry-Tang-274/AI-Lightroom/blob/main/docs/EDITING_WORKFLOWS.md">查看组图示例 ↗</a></p>
+    <p>Exports keep photographic EXIF by default. To omit GPS data, disable this option before exporting a new copy.</p>
+    <p class="zh-secondary">导出默认保留拍摄信息。分享前如果不想保留 GPS 定位，请关闭导出 EXIF 选项，重新导出。</p>
+  </section>
+
+  <section class="cv-section">
+    <h2>Manual and text-guided edits · 手动与文字调色</h2>
     <p>AI suggestions use the same settings as the manual controls. You can adjust or undo them, compare the result with the original, and export a new file. The original photograph stays unchanged.</p>
     <p class="zh-secondary">AI 建议的参数和手动操作使用同一套控件，可以继续调整、撤销，或与原图对比。编辑完成后导出新文件，原始照片保留。</p>
   </section>

@@ -16,7 +16,8 @@ title: Tang Zhi · 唐直
       <p class="home-lead">Biomedical Informatics undergraduate. I work on TCR sequence analysis, build small tools, and take a lot of photographs.</p>
       <p class="zh-secondary">生物医学信息学本科生。平时做 TCR 序列分析，也写工具、拍照，顺手把值得留下的东西放在这里。</p>
       <div class="home-actions">
-        <a class="button primary" href="#rooms">Explore the site</a>
+        <a class="button primary" href="/projects/">Selected work · 作品选</a>
+        <a class="button secondary" href="#rooms">Explore the site</a>
         <a class="button secondary" href="{{ '/notes' | relative_url }}">Notes · 随笔</a>
       </div>
     </div>
@@ -41,45 +42,53 @@ title: Tang Zhi · 唐直
 
   <section class="home-section" id="current-build">
     <div class="home-section-head">
-      <div><p class="home-kicker">RECENT BUILDS · 最近开发</p><h2>Photographs, tools, and a small daily list</h2></div>
-      <p class="zh-secondary">把最近做成、也在使用的东西放在这里。</p>
+      <div><p class="home-kicker">PROJECTS · 项目</p><h2>Selected work</h2></div>
+      <a class="text-link" href="/projects/">All projects · 全部项目 →</a>
     </div>
     <div class="room-grid">
-      <a class="room-card room-photo" href="https://garry-tang-274.github.io/light-between-gallery/">
-        <span>01</span><div><small>PHOTOGRAPHY · THREE.JS</small><h3>光隙 · LIGHT BETWEEN</h3><p>A continuous 3D photography exhibition, with an image atlas and contact sheet. Three previously published photographs make up this open-source demo.</p><p class="zh-secondary">把照片放进可以漫游的空间。公开演示附带三张作品，也可以换成自己的照片。</p></div><b>Enter the exhibition ↗</b>
+      <a class="room-card" href="/paper-reading-kit/">
+        <span>01</span><div><small>BROWSER · READING</small><h3>读页 · Paper Reading Kit</h3><p>A spam filter gets 91 out of 100 decisions right and still misses eight of the ten spam messages. Move the threshold to see why.</p><p class="zh-secondary">准确率有 91%，为什么还漏掉八成垃圾邮件？试着拖动阈值，看一百封邮件如何重新分组。</p></div><b>Read the note ↗</b>
       </a>
-      <a class="room-card" href="https://garry-tang-274.github.io/today-task-board/">
-        <span>02</span><div><small>OFFLINE · SINGLE HTML FILE</small><h3>一页 · Today Task Board</h3><p>A browser-local list for today’s tasks, with priorities, dates and JSON backup. Download one HTML file to use it offline.</p><p class="zh-secondary">先看今天要做的事。没有账号，任务保存在当前浏览器里。</p></div><b>Open the task board ↗</b>
+      <a class="room-card" href="/light-between-gallery/">
+        <span>02</span><div><small>BROWSER · PHOTOGRAPHY</small><h3>光隙 · Light Between</h3><p>I wanted to see what a portrait, a skyline and an aerial photograph would look like hanging in the same room.</p><p class="zh-secondary">我想看看，把一张人像、一幅城市全景和一张航拍挂在同一个房间里，会是什么样子。</p></div><b>Enter the gallery ↗</b>
       </a>
-      <a class="room-card" href="{{ '/ai-lightroom' | relative_url }}">
-        <span>03</span><div><small>WINDOWS · PHOTO EDITING</small><h3>AI Lightroom</h3><p>Exposure, colour, curves, HSL, masks, history and full-resolution export. Text instructions are an optional starting point for edits.</p><p class="zh-secondary">常规调色都能手动做，也可以用文字生成一组还能继续修改的参数。</p></div><b>Open project page ↗</b>
+      <a class="room-card" href="{{ '/ai-lightroom/' | relative_url }}">
+        <span>03</span><div><small>WINDOWS · PHOTOGRAPHY</small><h3>AI Lightroom</h3><p>I built a Windows editor for working through a shoot. Save a colour recipe once, then adjust exposure and masks for each frame.</p><p class="zh-secondary">我写的 Windows 照片编辑器。先把一组照片的色调存成配方，再逐张看曝光、调蒙版。</p></div><b>Open project page ↗</b>
+      </a>
+      <a class="room-card" href="/battlefield-web-fps-prototype/sortie/">
+        <span>04</span><div><small>BROWSER · GAME</small><h3>群岛前线 · Archipelago Frontline</h3><p>A single-player game with AI teams. Start 42 metres above a power station, or take a catamaran up the west channel. Play with a mouse and keyboard.</p><p class="zh-secondary">单人键鼠游戏。可以从电站上方 42 米处跳伞，也可以开双体艇走西航道。先挑一种开局，再到电脑上玩。</p></div><b>Choose a start ↗</b>
+      </a>
+      <a class="room-card" href="https://github.com/Garry-Tang-274/FieldSQL-Android/releases/latest">
+        <span>05</span><div><small>ANDROID · DATABASES</small><h3>FieldSQL</h3><p>A SQL workbench for a phone or tablet. Start with six coffee orders and work out why the city that sold more cups took in less money.</p><p class="zh-secondary">手机和平板上的 SQL 工作台。内置示例库只有六笔咖啡订单：上海多卖了三杯，销售额为什么反而低了？</p></div><b>Get the Android app ↗</b>
+      </a>
+      <a class="room-card" href="/today-task-board/">
+        <span>06</span><div><small>OFFLINE · SINGLE FILE</small><h3>一页 · Today Task Board</h3><p>One HTML file for my daily list. Search notes as well as titles, and see which tasks an old backup would change before merging it.</p><p class="zh-secondary">用一个 HTML 文件记下每天的事。标题和备注都能搜，合并旧备份前，还能看见哪些任务会被改动。</p></div><b>Open the board ↗</b>
       </a>
     </div>
   </section>
 
   <section class="home-section">
     <div class="home-section-head">
-      <div><p class="home-kicker">RECENT WORK</p><h2>A few things I keep using</h2></div>
-      <p class="zh-secondary">最近还在持续维护的几个小项目。</p>
+      <div><p class="home-kicker">TOOLS &amp; NOTES</p><h2>Tools and working notes · 工具和笔记</h2></div>
     </div>
     <div class="room-grid">
       <a class="room-card" href="https://github.com/Garry-Tang-274/Blackboard-AutoSync">
-        <span>01</span><div><small>COURSE MATERIALS · WINDOWS</small><h3>Blackboard AutoSync</h3><p>Incremental downloads and course selection, now with an optional class-date window and study-material queue.</p></div><b>GitHub ↗</b>
+        <span>01</span><div><small>WINDOWS</small><h3>Blackboard AutoSync</h3><p>Download course files with version history and an optional three-day study queue.</p><p class="zh-secondary">保留课件旧版，按需整理今天及后两天的资料。</p></div><b>GitHub ↗</b>
       </a>
-      <a class="room-card" href="https://garry-tang-274.github.io/battlefield-web-fps-prototype/">
-        <span>02</span><div><small>BROWSER GAME</small><h3>Archipelago Frontline</h3><p>A single-player island-conquest FPS with computer-controlled teams, five weapons and a scout vehicle.</p></div><b>Play ↗</b>
-      </a>
-      <a class="room-card" href="{{ '/toybox/' | relative_url }}">
-        <span>03</span><div><small>INTERACTIVE EXPERIMENTS</small><h3>怪玩具盒 · Toybox</h3><p>Eighteen small games, drawing tools, puzzles and simulations in one page.</p></div><b>Open Toybox ↗</b>
+      <a class="room-card" href="/toybox/">
+        <span>02</span><div><small>BROWSER</small><h3>怪玩具盒 · Toybox</h3><p>Eighteen small games, drawing tools, puzzles and simulations in one page.</p><p class="zh-secondary">十八个网页小实验。</p></div><b>Open Toybox ↗</b>
       </a>
       <a class="room-card" href="https://github.com/Garry-Tang-274/bioinformatics-paper-reading-workflow">
-        <span>04</span><div><small>RESEARCH</small><h3>Paper Reading Workflow</h3><p>Checklists for reading methods papers, checking baselines and deciding what is worth reproducing.</p></div><b>GitHub ↗</b>
+        <span>03</span><div><small>RESEARCH</small><h3>Paper Reading Workflow</h3><p>See two models trade places on the same fourteen predictions.</p><p class="zh-secondary">用十四条固定预测比较两种平均方法。</p></div><b>GitHub ↗</b>
       </a>
       <a class="room-card" href="https://github.com/Garry-Tang-274/windows-remote-research-playbook">
-        <span>05</span><div><small>TOOLS</small><h3>Remote Research Playbook</h3><p>Notes from SSH, VPN, TUN, proxy and remote-development problems I have actually run into.</p></div><b>GitHub ↗</b>
+        <span>04</span><div><small>WINDOWS</small><h3>Remote Research Playbook</h3><p>Troubleshooting notes on SSH, routing and a browser test that trapped the cursor.</p><p class="zh-secondary">整理远程连接、路由和一次鼠标受限的排查记录。</p></div><b>GitHub ↗</b>
       </a>
       <a class="room-card" href="https://github.com/Garry-Tang-274/student-calendar-coordinator">
-        <span>06</span><div><small>WORKFLOW</small><h3>Calendar Coordinator</h3><p>Rules for keeping mail, Blackboard updates, meetings and deadlines in one cleaner schedule.</p></div><b>GitHub ↗</b>
+        <span>05</span><div><small>COURSEWORK</small><h3>Calendar Coordinator</h3><p>Which single occurrence changes when a weekly class moves?</p><p class="zh-secondary">用一周的例子核对改期、取消和重复提醒。</p></div><b>GitHub ↗</b>
+      </a>
+      <a class="room-card" href="/projects/#notes">
+        <span>06</span><div><small>MORE</small><h3>OneDrive &amp; WeChat</h3><p>A OneDrive setup card and a local reader for Windows.</p><p class="zh-secondary">OneDrive 接入指令卡和 Windows 微信本地阅读工具。</p></div><b>See tools ↗</b>
       </a>
     </div>
   </section>
