@@ -11,16 +11,22 @@ description: A Windows photo editor with manual controls and optional AI editing
 
 <div class="page-shell">
   <section class="page-hero">
-    <p class="page-kicker">WINDOWS · 1.2.0</p>
+    <p class="page-kicker">WINDOWS · 1.3.0</p>
     <h1>AI Lightroom</h1>
-    <p class="lead-cn">Edit a set of photographs without losing your place. Save the colours and curves as a recipe, then fine-tune the exposure and masks on each frame.</p>
-    <p class="zh-secondary">把一组照片一起打开，先将色调和曲线存成配方，再按每张照片的光线单独调整曝光和蒙版。</p>
+    <p class="lead-cn">Compare four local looks on the same frame. Drag Amount to see how much of the original colour you want to keep, then save the settings as a recipe.</p>
+    <p class="zh-secondary">同一张照片试四种本地调色。拖动「力度」，决定保留多少原来的色彩，再把参数存成配方。</p>
     <div class="page-actions">
       <a class="button primary" href="https://github.com/Garry-Tang-274/AI-Lightroom/releases/latest">Windows download · 下载 ↗</a>
       <a class="button secondary" href="https://github.com/Garry-Tang-274/AI-Lightroom" target="_blank" rel="noopener">GitHub repository ↗</a>
       <a class="button secondary" href="{{ '/' | relative_url }}">Home</a>
       <a class="button secondary" href="{{ '/photography' | relative_url }}">Photography</a>
     </div>
+  </section>
+
+  <section class="cv-section">
+    <h2>Before the next edit · 动手微调之前</h2>
+    <p>Try Amount at 0% and 100% before moving another control. Press C to compare both sides and J to check clipping. Editing by hand or switching frames ends the temporary slider.</p>
+    <p class="zh-secondary">先把力度拖到 0% 和 100% 比较。按 C 看左右对比，按 J 检查溢出。继续手动修改或换片后，这次的力度条会收起。</p>
   </section>
 
   <section class="cv-section">

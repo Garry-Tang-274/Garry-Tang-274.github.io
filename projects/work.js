@@ -1,58 +1,140 @@
 const byId = id => document.getElementById(id);
+const root = document.documentElement;
 const language = byId("language");
-const photo = byId("photo");
-const link = byId("photo-link");
-const archive = "/assets/photography/";
-const pictures = [
+const prints = document.querySelector(".prints");
+const pair = prints.querySelector(".pair");
+const frames = [...pair.querySelectorAll("img")];
+const caption = byId("caption");
+const original = "https://light-between-photo-atelier.garrytang.chatgpt.site/covers/";
+const first = img => [img.getAttribute("src").split("/").pop().split(".")[0], img.alt, img.dataset.alt];
+const sets = [
   {
-    name: "Chengdu · 成都", src: photo.getAttribute("src"), full: link.getAttribute("href"),
-    en: photo.alt, zh: "两个人共撑一把伞走过雨中的斑马线。",
+    caption: [...caption.children].map(el => el.textContent),
+    photos: frames.map(first),
   },
   {
-    name: "Xinjiang · 新疆", src: archive + "xinjiang-desert-road.webp",
-    en: "An aerial view of a road through the desert in Xinjiang.", zh: "从空中俯瞰穿过新疆荒地的公路。",
+    caption: ["Two kinds of shade", "树荫下，日光里"],
+    photos: [
+      ["p084", "A pedestrian holds up a bag against the sun beside a striped wall.", "行人举着包遮阳，走过黑白相间的墙面。"],
+      ["r00017", "Sunlight through golden maple leaves.", "光穿过树冠，照亮金色的枫叶。"],
+    ],
   },
   {
-    name: "Li River · 漓江", src: archive + "gallery/photo-63103f81820d87b1-1600.webp",
-    full: "https://github.com/Garry-Tang-274/Garry-Tang-274.github.io/releases/download/gallery-originals-20260927/photo-63103f81820d87b1.png",
-    en: "The Li River winding through the hills seen from Xianggong Mountain.", zh: "从相公山望向蜿蜒在群峰间的漓江。",
+    caption: ["The last light, the first lamps", "日落，夜市亮灯"],
+    photos: [
+      ["r00090", "A figure looking at a phone at sunset.", "夕阳和楼群前，一个人低头看手机。"],
+      ["p039", "A lamp lights up the vegetables at a night market.", "夜市小摊的灯照亮蔬菜和桌面。"],
+    ],
   },
 ];
-const url = new URL(location.href);
-let chinese = url.searchParams.get("lang") === "zh";
+const ordinal = n => String(n).padStart(2, "0");
+let chinese = new URL(location.href).searchParams.get("lang") === "zh";
 let current = 0;
 
-function changePhoto(offset) {
-  current = (current + offset + pictures.length) % pictures.length;
-  const next = pictures[current];
-  if (photo.getAttribute("src") !== next.src) photo.src = next.src;
-  photo.alt = chinese ? next.zh : next.en;
-  link.href = next.full || next.src;
-  byId("place").textContent = next.name;
-  byId("counter").textContent = [current + 1, pictures.length].map(i => String(i).padStart(2, "0")).join(" / ");
+function showPair(index) {
+  current = (index + sets.length) % sets.length;
+  const set = sets[current];
+  pair.dataset.set = current;
+  set.photos.forEach(([id, en, zh], i) => {
+    const img = frames[i];
+    const next = "images/" + id + ".webp";
+    if (img.getAttribute("src") !== next) img.src = next;
+    img.alt = chinese ? zh : en;
+    img.parentElement.href = original + id + "-4096.webp";
+  });
+  caption.textContent = set.caption[Number(chinese)];
+  byId("count").textContent = ordinal(current + 1) + " / " + ordinal(sets.length);
 }
 
-const translatedImages = Array.from(document.querySelectorAll("img[data-alt]"),
-  img => ({img, en: img.alt, zh: img.dataset.alt}));
+byId("prev").onclick = () => showPair(current - 1);
+byId("next").onclick = () => showPair(current + 1);
+prints.addEventListener("keydown", event => {
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+    showPair(current + (event.key === "ArrowLeft" ? -1 : 1));
+  }
+});
+prints.querySelector(".controls").hidden = false;
 
+const images = [...document.querySelectorAll("main > :not(.opening) img[data-alt]")]
+  .map(img => ({img, en: img.alt, zh: img.dataset.alt}));
 function applyLanguage() {
-  document.documentElement.lang = chinese ? "zh-CN" : "en";
+  root.lang = chinese ? "zh-CN" : "en";
   language.textContent = chinese ? "English" : "中文";
-  document.title = chinese ? "作品选 · 唐直 Zhi Tang" : "Selected work · Zhi Tang 唐直";
-  for (const {img, en, zh} of translatedImages) img.alt = chinese ? zh : en;
-  changePhoto(0);
+  language.lang = chinese ? "en" : "zh-CN";
+  document.title = chinese ? "唐直 · 作品选" : "Zhi Tang 唐直 · Selected work";
+  for (const {img, en, zh} of images) img.alt = chinese ? zh : en;
+  showPair(current);
 }
-
-language.addEventListener("click", () => {
+language.onclick = () => {
   chinese = !chinese;
-  applyLanguage();
   const next = new URL(location.href);
   if (chinese) next.searchParams.set("lang", "zh");
   else next.searchParams.delete("lang");
   history.replaceState(null, "", next);
-});
-byId("prev").addEventListener("click", () => changePhoto(-1));
-byId("next").addEventListener("click", () => changePhoto(1));
+  applyLanguage();
+};
 language.hidden = false;
-document.querySelector(".controls").hidden = false;
 applyLanguage();
+
+// Each article remains a complete, linkable entry on phones and without JavaScript.
+const wide = matchMedia("(min-width: 801px)");
+const choices = byId("choices");
+const panels = [...document.querySelectorAll(".collection article")];
+const tabs = panels.map((panel, i) => {
+  const tab = document.createElement("button");
+  tab.id = "tab-" + panel.id;
+  tab.type = "button";
+  tab.setAttribute("role", "tab");
+  tab.setAttribute("aria-controls", panel.id);
+  const n = document.createElement("i");
+  n.setAttribute("aria-hidden", "true");
+  n.textContent = ordinal(i + 1);
+  tab.append(n, ...[...panel.querySelector("h3").children].map(el => el.cloneNode(true)));
+  tab.onclick = () => activate(i, true);
+  choices.append(tab);
+  return tab;
+});
+let selected = 0;
+function activate(index, userAction = false) {
+  selected = index;
+  choices.hidden = !wide.matches;
+  panels.forEach((panel, i) => {
+    const active = i === index;
+    const button = tabs[i];
+    button.setAttribute("aria-selected", String(active));
+    button.tabIndex = active ? 0 : -1;
+    panel.hidden = wide.matches && !active;
+    panel.querySelector("h3").hidden = wide.matches;
+    if (wide.matches) {
+      panel.setAttribute("role", "tabpanel");
+      panel.setAttribute("aria-labelledby", button.id);
+    } else {
+      panel.removeAttribute("role");
+      panel.removeAttribute("aria-labelledby");
+    }
+  });
+  if (userAction) {
+    const next = new URL(location.href);
+    next.hash = panels[index].id;
+    history.replaceState(null, "", next);
+  }
+}
+choices.onkeydown = event => {
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  const length = tabs.length;
+  const move = {ArrowUp: (selected + length - 1) % length, ArrowDown: (selected + 1) % length, Home: 0, End: length - 1};
+  if (!Object.hasOwn(move, event.key)) return;
+  event.preventDefault();
+  activate(move[event.key], true);
+  tabs[selected].focus();
+};
+function followHash() {
+  const index = panels.findIndex(panel => location.hash === "#" + panel.id);
+  activate(index < 0 ? selected : index);
+  if (index >= 0 && wide.matches) byId("work").scrollIntoView({behavior: "instant"});
+}
+wide.addEventListener("change", () => activate(selected));
+window.addEventListener("hashchange", followHash);
+followHash();

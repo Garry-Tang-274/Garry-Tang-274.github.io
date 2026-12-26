@@ -46,17 +46,17 @@ title: Tang Zhi · 唐直
       <a class="text-link" href="/projects/">All projects · 全部项目 →</a>
     </div>
     <div class="room-grid">
-      <a class="room-card" href="/paper-reading-kit/">
-        <span>01</span><div><small>BROWSER · READING</small><h3>读页 · Paper Reading Kit</h3><p>A spam filter gets 91 out of 100 decisions right and still misses eight of the ten spam messages. Move the threshold to see why.</p><p class="zh-secondary">准确率有 91%，为什么还漏掉八成垃圾邮件？试着拖动阈值，看一百封邮件如何重新分组。</p></div><b>Read the note ↗</b>
+      <a class="room-card" href="/projects/#lightroom">
+        <span>01</span><div><small>WINDOWS · PHOTOGRAPHY</small><h3>AI Lightroom</h3><p>I wrote this editor to compare four looks on the same photograph, dial one back and reuse it across a shoot.</p><p class="zh-secondary">给自己写的修图软件。同一张照片试四种调色，挑好之后调力度，再存成配方。</p></div><b>Open project ↗</b>
+      </a>
+      <a class="room-card" href="/battlefield-web-fps-prototype/sortie/#tide">
+        <span>02</span><div><small>BROWSER · GAME</small><h3>群岛前线 · Archipelago Frontline</h3><p>In a fleet battle, carry a transmitter across the line and defend the antenna for seven seconds. Play solo with a mouse and keyboard.</p><p class="zh-secondary">单人键鼠游戏。两支舰队在沉船边交火，带着火控器越过标线，架起天线，守住七秒。</p></div><b>Choose a start ↗</b>
       </a>
       <a class="room-card" href="/light-between-gallery/">
-        <span>02</span><div><small>BROWSER · PHOTOGRAPHY</small><h3>光隙 · Light Between</h3><p>I wanted to see what a portrait, a skyline and an aerial photograph would look like hanging in the same room.</p><p class="zh-secondary">我想看看，把一张人像、一幅城市全景和一张航拍挂在同一个房间里，会是什么样子。</p></div><b>Enter the gallery ↗</b>
+        <span>03</span><div><small>BROWSER · PHOTOGRAPHY</small><h3>光隙 · Light Between</h3><p>Three photographs from my exhibition. Start with the panorama and follow the riverbank across Hangzhou.</p><p class="zh-secondary">从《光隙》里选了三张照片。先点开最宽的那张，放大后沿着江岸看杭州。</p></div><b>Enter the gallery ↗</b>
       </a>
-      <a class="room-card" href="{{ '/ai-lightroom/' | relative_url }}">
-        <span>03</span><div><small>WINDOWS · PHOTOGRAPHY</small><h3>AI Lightroom</h3><p>I built a Windows editor for working through a shoot. Save a colour recipe once, then adjust exposure and masks for each frame.</p><p class="zh-secondary">我写的 Windows 照片编辑器。先把一组照片的色调存成配方，再逐张看曝光、调蒙版。</p></div><b>Open project page ↗</b>
-      </a>
-      <a class="room-card" href="/battlefield-web-fps-prototype/sortie/">
-        <span>04</span><div><small>BROWSER · GAME</small><h3>群岛前线 · Archipelago Frontline</h3><p>A single-player game with AI teams. Start 42 metres above a power station, or take a catamaran up the west channel. Play with a mouse and keyboard.</p><p class="zh-secondary">单人键鼠游戏。可以从电站上方 42 米处跳伞，也可以开双体艇走西航道。先挑一种开局，再到电脑上玩。</p></div><b>Choose a start ↗</b>
+      <a class="room-card" href="https://github.com/Garry-Tang-274/localresearch-papers">
+        <span>04</span><div><small>PYTHON · RESEARCH</small><h3>LocalResearch Papers</h3><p>Look up one paper by DOI and compare the publication dates each index reports.</p><p class="zh-secondary">用 DOI 查同一篇论文，比较各个数据库给出的发表日期。</p></div><b>GitHub ↗</b>
       </a>
       <a class="room-card" href="https://github.com/Garry-Tang-274/FieldSQL-Android/releases/latest">
         <span>05</span><div><small>ANDROID · DATABASES</small><h3>FieldSQL</h3><p>A SQL workbench for a phone or tablet. Start with six coffee orders and work out why the city that sold more cups took in less money.</p><p class="zh-secondary">手机和平板上的 SQL 工作台。内置示例库只有六笔咖啡订单：上海多卖了三杯，销售额为什么反而低了？</p></div><b>Get the Android app ↗</b>

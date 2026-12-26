@@ -9,7 +9,7 @@ The [project index](projects/index.html) and [Toybox](toybox/index.html) are sta
 ## Site structure
 
 - `/` — personal homepage and selected work
-- `/projects/` — six featured projects, more tools and worked examples
+- `/projects/` — five featured projects, a selection of photographs, tools and worked examples
 - `/ai-lightroom/` — AI Lightroom project page
 - `/toybox/` — eighteen interactive browser experiments
 - `/photography/` — photography gallery
@@ -61,6 +61,8 @@ The site may link to public repositories and a public academic CV, but it should
 
 ## Updating the project index
 
-Use the existing article layout in [projects/index.html](projects/index.html). Update both language spans, the screenshot description and the two destination links. Keep project links separate from the source links: each demo should open directly, without a sign-in or an automatic download.
+Keep each project in a self-contained article in [projects/index.html](projects/index.html). Its ID is a shareable link, e.g. [/projects/?lang=zh#frontline](https://garry-tang-274.github.io/projects/?lang=zh#frontline). Desktop tabs are built from the article headings. On narrow screens or without JavaScript, all five articles remain visible. Update the text and screenshot descriptions in both languages. Keep project links separate from the source links: each demo should open directly, without a sign-in or an automatic download.
 
-The three local screenshots come from [Light Between](https://github.com/Garry-Tang-274/light-between-gallery/blob/main/media/preview.png), [AI Lightroom](https://github.com/Garry-Tang-274/AI-Lightroom/blob/main/docs/assets/application-shell.png) and [FieldSQL](https://github.com/Garry-Tang-274/FieldSQL-Android/blob/main/docs/screenshots/tablet-workbench.png). The reader, game and task board serve their own screenshots from their GitHub Pages paths. The opening photographs reuse the public website collection. Their order, original links and alt text live in [projects/work.js](projects/work.js).
+The three local screenshots come from [Light Between](https://github.com/Garry-Tang-274/light-between-gallery/blob/main/media/preview.png), [AI Lightroom](https://github.com/Garry-Tang-274/AI-Lightroom/blob/main/docs/assets/application-shell.png) and [FieldSQL](https://github.com/Garry-Tang-274/FieldSQL-Android/blob/main/docs/screenshots/tablet-workbench.png). The game and task board serve their own screenshots from their GitHub Pages paths.
+
+The opening diptychs reuse six of my published photographs. The first pair is in the HTML. Keep its filenames, aspect ratio and descriptions in sync with [projects/work.js](projects/work.js), which handles the other pairs and full-size links to [Light Between](https://light-between-photo-atelier.garrytang.chatgpt.site/).
